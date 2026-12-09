@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build": "npm --prefix hpu-canteen run build"
+  },
+  "dependencies": {
+    "firebase": "^12.19.0",
+    "lucide-react": "^1.52.0",
+    "react-router-dom": "^7.18.4"
+  }
+}
